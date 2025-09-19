@@ -49,7 +49,7 @@ export const PROFILE = {
     </span>
   ),
   info: [
-    "AI & ML Enthusiast | Expertise in Python Programming, PyTorch, LLMs training and fine-tuning, RAG.",
+    "AI/ML Engineer | Expertise in Python Programming, PyTorch, LLMs training and fine-tuning, RAG.",
   ],
 };
 
@@ -60,22 +60,21 @@ export const ABOUT = {
     "I'm always on the lookout for oppoertunities that push me out of my comfort zone, something that keeps me excited to wake up and dive in every day. I love learning new things, figuring out how they work, and then using that knowledge to create something unique and meaningful.", 
     "For me, it's all about solving interesting problems and building applications that feel innovative and impactful. If it's challenging and gives me room to grow, I'm all in.", 
     "I'll admit it—I'm not the 'grind LeetCode all day' kind of person. But what I bring to the table is a strong focus on top-down analysis and a first-principles approach to problem-solving.",
-    "I love breaking down complex challenges into actionable steps and collaborating with my team to ship clean, working code. Oh, and yes, I know my way around GitHub and can definitely merge that PR 😊.",
-    "PS: I learned React.js, Java script, HTML, and CSS to build this website over the winter break ❄️ 🔍📖💻 🏋️‍♂️",
+    "I love breaking down complex challenges into actionable steps and collaborating with my team to ship clean, working code. Oh, and yes, I know my way around GitHub and can definitely merge that PR 😊 with proper review.",
   ],
 };
 
 export const PROJECTS = [
   {
-    title: "Claimifying Social Media Posts with Self-Refinement",
-    subtitle: "This project uses a combination of prompting strategies and an iterative Self-Refinement stage. In this stage, the same LLM that generates the initial claim provides feedback based on specific criteria evaluating the check-worthiness of the claim against the input text. This feedback, along with the input and initial claim, is fed back into the same LLM, which generates a refined version of the claim.",
+    title: "👉 CheckThat AI",
+    subtitle: "This is an AI-powered claim normalization and fact-checking platform designed to streamline the verification process for fact-checkers and content analysts. CheckThat AI represents an innovative approach to combating misinformation by making the fact-checking process more efficient and scalable, particularly valuable for organizations dealing with high volumes of social media content that requires verification.",
     image: image1,
-    githubLink: "https://github.com/Nikhil-Kadapala/clef2025-checkthat-lab-task2",
-    demoLink: "https://nikhil-kadapala.github.io/clef2025-checkthat-lab-task2"
+    githubLink: "https://github.com/Nikhil-Kadapala/checkthat-ai",
+    demoLink: "https://checkthat-ai.com"
   },
   {
     title: "Resume Job Description Ranking",
-    subtitle: "This project exploits the capability of LLMs towards evaluating resumes against a given job description and classify them as either good fit, partial fit, or not fit along with providing an overall score, a rationale explaining the reasons for the classification and the score, and suggestions to better tailor the resume to fit the job description including personalized recommendations to close any and all gaps in the resume.",
+    subtitle: "This project exploits the capability of LLMs towards evaluating resumes against a given job description and classify them as either good fit, partial fit, or not fit along with providing a rationale explaining the reasons for the classification and suggestions to better tailor the resume to fit the job description including personalized recommendations to close any and all gaps in the resume.",
     image: image2,
     githubLink: "https://github.com/Nikhil-Kadapala/Resume-Job-Description-Ranking",
     demoLink: "https://nikhil-kadapala.github.io/Resume-Job-Description-Ranking"
