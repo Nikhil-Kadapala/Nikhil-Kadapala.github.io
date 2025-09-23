@@ -22,6 +22,7 @@ import pandasLogo from "../assets/pandas.svg";
 import awsLogo from "../assets/aws.svg";
 
 import image1 from "../assets/project1.png";
+import image11 from "../assets/project1.1.png";
 import image2 from "../assets/project2.svg";
 import image3 from "../assets/project3.svg";
 
@@ -73,11 +74,16 @@ export const PROJECTS = [
     demoLink: "https://checkthat-ai.com"
   },
   {
+    title: "Fine-tuning Vs Prompting in Claim Extraction",
+    subtitle: "Explored various methods of prompting and in-context learning, including few-shot prompting and fine-tuning with different LLM families, with the goal of extracting check-worthy claims from social media passages.",
+    image: image11,
+    paperLink: "https://arxiv.org/abs/2509.06883"
+  },
+  {
     title: "Resume Job Description Ranking",
     subtitle: "This project exploits the capability of LLMs towards evaluating resumes against a given job description and classify them as either good fit, partial fit, or not fit along with providing a rationale explaining the reasons for the classification and suggestions to better tailor the resume to fit the job description including personalized recommendations to close any and all gaps in the resume.",
     image: image2,
-    githubLink: "https://github.com/Nikhil-Kadapala/Resume-Job-Description-Ranking",
-    demoLink: "https://nikhil-kadapala.github.io/Resume-Job-Description-Ranking"
+    githubLink: "https://github.com/Nikhil-Kadapala/Resume-Job-Description-Ranking"
   },
   {
     title: "Sentiment Analysis through Human-aligned Rationalization",
