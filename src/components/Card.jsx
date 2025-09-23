@@ -2,7 +2,7 @@ import React from "react";
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 import PropTypes from 'prop-types';
 
-const Card = ({ image, title, subtitle, githubLink, demoLink }) => {
+const Card = ({ image, title, subtitle, githubLink, demoLink, paperLink }) => {
   return (
     <div className="m-4 block max-w-sm overflow-hidden rounded-lg">
       <div className="relative">
@@ -29,6 +29,16 @@ const Card = ({ image, title, subtitle, githubLink, demoLink }) => {
                 className="flex items-center bg-gray-800 hover:bg-gray-900 text-white font-bold py-2 px-4 rounded"
               >
                 <FaGithub className="mr-2" /> GitHub
+              </a>
+            )}
+            {paperLink && (
+              <a
+                href={paperLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center bg-gray-800 hover:bg-gray-900 text-white font-bold py-2 px-4 rounded"
+              >
+                <FaExternalLinkAlt className="mr-2" /> View Paper
               </a>
             )}
           </div>
