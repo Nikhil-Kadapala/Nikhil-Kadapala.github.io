@@ -42,7 +42,7 @@ const Projects = () => {
         variants={containerVariants}
         viewport={{ root: Projects }}
       >
-        Projects
+        Projects & Research
       </motion.h2>
       <motion.div
         className="flex flex-wrap justify-center text-pretty py-8"
@@ -64,6 +64,7 @@ const Projects = () => {
               subtitle={project.subtitle}
               githubLink={project.githubLink}
               demoLink={project.demoLink}
+              paperLink={project.paperLink}
               className="text-black text-5xl font-semibold"
             />
           </motion.div>
