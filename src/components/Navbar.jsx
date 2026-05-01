@@ -1,7 +1,7 @@
 import { useState } from "react";
 import logo from "../assets/profile-pictures/logo.gif";
 import { NAVIGATION_LINKS } from "../constants";
-import { FaBars, FaTimes } from "react-icons/fa";
+import { FaBars, FaTimes, FaChevronDown } from "react-icons/fa";
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -42,11 +42,12 @@ const Navbar = () => {
                 {NAVIGATION_LINKS.map((item, index) => (
                   <li key={index}>
                     <a
-                      className="text-md hover:text-red-800"
+                      className="text-md hover:text-red-800 flex items-center gap-1"
                       href={item.href}
                       onClick={(e) => handleLinkClick(e, item.href)}
                     >
                       {item.label}
+                      {item.label === "Resume" && <FaChevronDown className="w-3 h-3" />}
                     </a>
                   </li>
                 ))}
@@ -81,11 +82,12 @@ const Navbar = () => {
               {NAVIGATION_LINKS.map((item, index) => (
                 <li key={index}>
                   <a
-                    className="block w-full text-xl font-semibold"
+                    className="block w-full text-xl font-semibold flex items-center gap-2"
                     href={item.href}
                     onClick={(e) => handleLinkClick(e, item.href)}
                   >
                     {item.label}
+                    {item.label === "Resume" && <FaChevronDown className="w-4 h-4" />}
                   </a>
                 </li>
               ))}
